@@ -8,6 +8,18 @@ The Local Evidence Atlas makes that question visible. It separates map resources
 
 [Browse all 102,274 location records](./site/records/index.html), or [explore the focused Downtown LA comparison](./site/preview/index.html). The full catalog retains every map-source row across all 12 layers, all 5,286 Flyover camera frames, the complete coverage wire data and exact PCI indexes. Details load when requested. Personal hardware and access information is removed from these prepared research copies; the complete source evidence bundle remains private. Neither view is a live radio survey.
 
+## Contents
+
+- [Run the research preview locally](#run-the-research-preview-locally)
+- [Source rights and publication status](#source-rights-and-publication-status)
+- [Start with the source](#start-with-the-source)
+- [Related research](#related-research)
+- [Read the identifiers before connecting the dots](#read-the-identifiers-before-connecting-the-dots)
+- [The Downtown LA case: one identity, two estimates](#the-downtown-la-case-one-identity-two-estimates)
+- [What the parser resolved](#what-the-parser-resolved)
+- [What could establish the missing links?](#what-could-establish-the-missing-links)
+- [Why this belongs on an ordinary computer](#why-this-belongs-on-an-ordinary-computer)
+
 ## Run the research preview locally
 
 This README is the canonical case-study article for this research source tree. The links above open page-source files in `site/`; run the helper to use the interactive interface with its local data requests:
